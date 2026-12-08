@@ -122,7 +122,20 @@ $('document').ready(function(){
 		$(this).fadeOut('slow').delay(5000).promise().done(function(){
 			$('#cake_fadein').fadeIn('slow');
 		});
-	});	
+	$('#surprise_btn').click(function(){
+		$('#secret_note').slideToggle('slow');
+	});
+
+	$('#love_btn_yes').click(function(){
+		$('#love_response').text('Yay! Arfa juga sayang banget sama Atya selamanya! ❤️🥰');
+	});
+
+	$('#love_btn_no').hover(function(){
+		var x = Math.random() * 150 - 75;
+		var y = Math.random() * 50 - 25;
+		$(this).css('transform', 'translate(' + x + 'px, ' + y + 'px)');
+	});
+});
 
 	$('#cake_fadein').click(function(){
 		$('.cake').fadeIn('slow');
@@ -176,13 +189,12 @@ $('document').ready(function(){
 			$("p:nth-child("+i+")").fadeOut('slow').delay(800).promise().done(function(){
 			i=i+1;
 			$("p:nth-child("+i+")").fadeIn('slow').delay(1000);
-			if(i==19){
-				$("p:nth-child(18)").fadeOut('slow').promise().done(function () {
+			if(i==20){
+				$("p:nth-child(19)").fadeOut('slow').promise().done(function () {
 					$('.cake').fadeIn('fast');
+					$('#extra-section').fadeIn('slow');
 				});
-				
-			}
-			else{
+			} else {
 				msgLoop(i);
 			}			
 
