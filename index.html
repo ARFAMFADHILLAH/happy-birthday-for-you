@@ -1,217 +1,171 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]> <html class="ie lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>    <html class="ie lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>    <html class="ie lt-ie9"> <![endif]-->
-<!--[if gt IE 8]> <html> <![endif]-->
-<!--[if !IE]><!--><html lang="en"><!-- <![endif]-->
+<html lang="id">
 <head>
-	<title>Barakallahu Fii Umrik Atya Rianina Putri</title>
-	<meta charset="UTF-8" />
-	<meta name="description" content="Happy Birthday Atya Rianina Putri">
-	<meta name="robots" content="index, follow" />
-	<link rel="author" href="https://plus.google.com/u/1/+AyushSharma1/" /> 
-    <meta name="keywords" content="Birthday, Happy">
-    <!-- Strat of Facebook Meta -->
-    <meta property="og:type" content="E-Greeting" />
-    <meta property="og:image" content="assets/favicon.ico" />
-    <meta property="og:description" content="Wish you a very Happy Birthday">
-    <!-- End of Facebook Meta Tags -->
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta name="apple-mobile-web-app-status-bar-style" content="black">
-	<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
-	<link rel="stylesheet" type="text/css" href="assets/stylesheet.css">
-	<link rel="stylesheet" type="text/css" href="assets/loading.css">
-	<link href='http://fonts.googleapis.com/css?family=Signika' rel='stylesheet' type='text/css'>
-	<!-- <link href='http://fonts.googleapis.com/css?family=Nunito' rel='stylesheet' type='text/css'> -->
-	<link rel="stylesheet/less" href="assets/cake.less">
-	<script src="//cdnjs.cloudflare.com/ajax/libs/less.js/2.1.0/less.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barakallahu Fii Umrik Atya Rianina Putri - 21st Birthday">
+    <title>Barakallahu Fii Umrik Atya Rianina Putri</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 </head>
-
 <body>
-	<div class="loading"></div>
-	<audio class="song" controls loop>
-        <source src="assets/hbd.mp3"></source>
-	   Your browser isn't invited for super fun audio time.
+    <div class="container-fluid">
+        <div class="row">
+            <div class="loader">
+                <button id="play" class="golden-btn">Buka Surprise 🎁</button>
+            </div>
+        </div>
+    </div>
+
+    <audio class="song" loop>
+        <source src="music.mp3" type="audio/mpeg">
     </audio>
-    <div class="balloons text-center" id="b1">
-    	<h2 style="color:#F2B300;">A</h2>
-    </div>
-    <div class="balloons text-center" id="b2">
-    	<h2 style="color:#0719D4;">T</h2>
-    </div>
-	<div class="balloons text-center" id="b3">
-    	<h2 style="color:#D14D39;">Y</h2>
-    </div>
-	<div class="balloons text-center" id="b4">
-    	<h2 style="color:#8FAD00;">A</h2>
-    </div>
-	<div class="balloons text-center" id="b5">
-    	<h2 style="color:#8377E4;">♥</h2>
-    </div>
-    <div class="balloons text-center" id="b6">
-    	<h2 style="color:#99C96A;"></h2>
-    </div>
-    <div class="balloons text-center" id="b7">
-    	<h2 style="color:#20CFB4;"></h2>
+
+    <canvas id="confetti"></canvas>
+
+    <div class="main">
+        <div class="container pt-5 pb-5">
+            <div class="row justify-content-center">
+                <div class="col-12 col-xl-8 text-center mb-4">
+                    <img src="img/banner.png" alt="Birthday Banner" class="img-fluid banner-img">
+                </div>
+
+                <div class="col-12 text-center mb-4">
+                    <div id="name" class="area">Atya</div>
+                </div>
+
+                <div class="col-12 text-center mb-5">
+                    <div class="type-wrap">
+                        <div id="typed-strings" class="typing">
+                            <h2>Barakallahu Fii Umrik <i id="nae">Atya Rianina Putri</i></h2>
+                            <h2>Selamat Ulang Tahun ke-21! 🎉</h2>
+                            <h2>09 Desember 2026</h2>
+                        </div>
+                        <span id="typed" style="white-space:pre;"></span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-xl-4 cake-container">
+                    <img src="img/cake.gif" alt="Birthday Cake" class="img-fluid cake-img">
+                </div>
+            </div>
+
+            <!-- Message Card Section -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-12 col-xl-10">
+                    <div class="message-card wow fadeInUp">
+                        <div class="message-header">
+                            <i class="fas fa-heart"></i>
+                            <h3>Untuk Kamu, Sayangku ❤️</h3>
+                        </div>
+                        <div class="message-content">
+                            <p>Hari ini, tanggal <strong>09 Desember 2026</strong>, adalah hari paling spesial sedunia karena wanita terindah di hidupku berulang tahun ke-21!</p>
+                            <p><strong>ATYA RIANINA PUTRI</strong></p>
+                            <p>Barakallahu fii umrik sayangku! 🌸</p>
+                            <p>Terima kasih sudah lahir ke dunia dan terima kasih udah hadir di hidupku. Setiap detik bareng kamu itu berharga banget.</p>
+                            <p>Semoga di umur 21 yang baru ini, semua impian dan cita-cita kamu tercapai. Selalu diberi kesehatan, kebahagiaan, dan makin disayang orang-orang sekitar.</p>
+                            <p>Maaf kalau aku belum jadi yang sempurna, tapi aku bakal selalu berusaha jadi yang terbaik buat kamu. Tetap jadi Atya yang manis, kuat, dan ceria ya.</p>
+                            <p class="love-signature">Aku sayang banget sama kamu, luvv! ❤️</p>
+                            <p class="love-signature">Sekali lagi, Barakallahu fii umrik Atya Rianina Putri!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Section -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-12 col-xl-10">
+                    <div class="gallery-section wow fadeInUp">
+                        <h3 class="gallery-title">Us Together ❤️</h3>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="img/bd1.jpg" alt="Our Memory" onerror="this.src='img/banner.png'">
+                                <div class="gallery-caption">Our Beautiful Memory 💑</div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="img/vine.png" alt="Sweet Moment" onerror="this.src='img/banner.png'">
+                                <div class="gallery-caption">Sweetest Time Together ✨</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-section wow fadeInUp" style="margin-top: 3rem;">
+                        <h3 class="gallery-title">The Birthday Girl (Solo) 👑</h3>
+                        <div class="gallery-grid">
+                            <div class="gallery-item solo">
+                                <img src="img/uggreen.png" alt="Atya Solo" onerror="this.src='img/banner.png'">
+                                <div class="gallery-caption">Atya Rianina Putri - Sweet 21 🎉</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Love Question -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-12 col-xl-8">
+                    <div class="love-question wow fadeInUp">
+                        <h3>Quick Question for You, Sayang! 💕</h3>
+                        <p>Seberapa sayang kamu ke Arfa hari ini?</p>
+                        <div class="love-buttons">
+                            <button id="love_btn_yes" class="btn btn-love-yes">Sayang Banget! 🥰</button>
+                            <button id="love_btn_no" class="btn btn-love-no">Biasa Aja 😜</button>
+                        </div>
+                        <p id="love_response" class="love-response"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secret Love Note -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-12 col-xl-8">
+                    <div class="secret-note-section wow fadeInUp">
+                        <button id="surprise_btn" class="btn btn-surprise">Click For Secret Love Note 💌</button>
+                        <div id="secret_note" class="secret-note">
+                            <h4>To My Dearest Atya Rianina Putri, 💖</h4>
+                            <p>Happy 21st Birthday, kesayanganku! Di hari spesial tanggal 09 Desember 2026 ini, aku cuma mau bilang terima kasih banyak udah jadi perempuan paling sabar, hebat, dan berarti di hidup aku. Semoga bertambahnya usia kamu ini membawa berkah yang melimpah, makin sukses kuliah/karirnya, dan semua impian kamu satu persatu tercapai. Ingat ya, aku bakal selalu ada di samping kamu dalam keadaan apapun. I love you so, so much! ✨🌸</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <img src="img/Balloon-Border.png" width="100%" class="balloon-border">
+
+        <!-- Footer -->
+        <footer class="professional-footer">
+            <p>Made with <i class="fas fa-heart"></i> by Arfa for Atya Rianina Putri</p>
+        </footer>
     </div>
 
-    <img src="assets/Balloon-Border.png" width="100%" class="balloon-border">
- 
+    <script src="https://unpkg.com/magic-snowflakes/dist/snowflakes.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/typed.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Initialize WOW.js
+        new WOW().init();
 
-	<div class="container">
-		
-		<div class="row">
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_yellow"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_red"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_blue"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_green"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_pink"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_orange"></div>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col-md-12 text-center">
-				<img src="assets/banner.png" class="bannar">
-			</div>
-		</div>
-		<div class="row cake-cover">
-			<div class="col-md-12 texr-center">
-				<div class="cake">
-				  <div class="velas">
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				  </div>
-				  <div class="cobertura"></div>
-				  <div class="bizcocho"></div>
-				</div>
-			</div>
-		</div>
-		<div class="row message">
-			<div class="col-md-12">
-				<p>Hari ini...</p>
-				<p>tanggal 09 Desember 2026</p>
-				<p>hari yang paling spesial sedunia</p>
-				<p>buat wanita terindah di hidupku</p>
-				<p><strong>ATYA RIANINA PUTRI</strong></p>
-				<p>Selamat ulang tahun yang ke-21 tahun! 🎉</p>
-				<p>Barakallahu fii umrik sayangku!</p>
-				<p>Terima kasih sudah lahir ke dunia</p>
-				<p>dan terima kasih udah hadir di hidupku</p>
-				<p>Setiap detik bareng kamu itu berharga banget</p>
-				<p>Semoga di umur 21 yang baru ini</p>
-				<p>semua impian dan cita-cita kamu tercapai</p>
-				<p>Selalu diberi kesehatan, kebahagiaan</p>
-				<p>dan makin disayang orang-orang sekitar</p>
-				<p>Maaf kalau aku belum jadi yang sempurna</p>
-				<p>tapi aku bakal selalu berusaha jadi yang terbaik buat kamu</p>
-				<p>Tetap jadi Atya yang manis, kuat, dan ceria ya</p>
-				<p>Aku sayang banget sama kamu, luvv! ❤️</p>
-				<p>Sekali lagi, Barakallahu fii umrik Atya Rianina Putri!</p>
-			</div>
-		</div>
-		<div class="navbar navbar-fixed-bottom">
-			<div class="row">
-				<div class="col-md-6 text-center col-md-offset-3">
-					<button class="btn btn-primary" id="turn_on">Turn On Lights</button>
-					<button class="btn btn-primary" id="play">Play Music</button>
-					<button class="btn btn-primary" id="bannar_coming">Let's Decorate</button>
-					<button class="btn btn-primary" id="balloons_flying">Fly With Balloons</button>
-					<button class="btn btn-primary" id="cake_fadein">Most Delicious Cake Ever</button>
-					<button class="btn btn-primary" id="light_candle"> Light Candle</button>
-					<button class="btn btn-primary" id="wish_message">Barakallahu Fii Umrik</button>
-					<button class="btn btn-primary" id="story">A mesage for you</button>
-					<!-- <button class="btn btn-primary" id="cake_cut">Lrt's Cut the Cake</button> -->
-				</div>
-			</div>
-		</div>
+        // Love button interactions
+        $('#love_btn_yes').click(function() {
+            $('#love_response').html('Yay! Arfa juga sayang banget sama Atya selamanya! ❤️🥰').addClass('show');
+        });
 
-		<!-- Extra Interactive Section & Gallery -->
-		<div id="extra-section" style="display:none; margin-top: 80px; padding-bottom: 100px; padding-left: 15px; padding-right: 15px;" class="text-center">
-			<hr style="border-color: rgba(255,255,255,0.3); width: 60%; margin: 40px auto;">
-			<h2 style="color: #fff; font-family: 'Signika', sans-serif; margin-bottom: 20px; font-size: 24px;">Special Gallery & Memories for 21st Birthday</h2>
-			<p style="color: #eee; font-size: 15px; margin-bottom: 30px;">Scroll down for your special memories and surprises, my luvv! ✨</p>
-			
-			<!-- Section 1: Our Moments Together -->
-			<h3 style="color: #fff; font-family: 'Signika', sans-serif; margin-bottom: 20px;">Us Together ❤️</h3>
-			<div class="row" style="max-width: 900px; margin: 0 auto;">
-				<div class="col-md-4 col-xs-12" style="margin-bottom: 20px;">
-					<div class="polaroid-card" style="transform: rotate(-2deg);">
-						<img src="assets/img/bd1.jpg" alt="Atya & Arfa 1" onerror="this.src='banner.png'">
-						<p>Our Beautiful Memory 💑</p>
-					</div>
-				</div>
-				<div class="col-md-4 col-xs-12" style="margin-bottom: 20px;">
-					<div class="polaroid-card" style="transform: rotate(2deg);">
-						<img src="assets/img/vine.png" alt="Atya & Arfa 2" onerror="this.src='banner.png'">
-						<p>Sweetest Time Together ✨</p>
-					</div>
-				</div>
-			</div>
+        $('#love_btn_no').hover(function() {
+            var x = Math.random() * 150 - 75;
+            var y = Math.random() * 50 - 25;
+            $(this).css('transform', 'translate(' + x + 'px, ' + y + 'px)');
+        });
 
-			<!-- Section 2: Full Solo Atya -->
-			<h3 style="color: #fff; font-family: 'Signika', sans-serif; margin-top: 40px; margin-bottom: 20px;">The Birthday Girl (Solo) 👑</h3>
-			<div class="row" style="max-width: 900px; margin: 0 auto;">
-				<div class="col-md-6 col-xs-12" style="margin-bottom: 20px; margin-left: auto; margin-right: auto; float: none;">
-					<div class="polaroid-card" style="transform: rotate(1deg);">
-						<img src="assets/img/uggreen.png" alt="Atya Solo" onerror="this.src='banner.png'">
-						<p>Atya Rianina Putri - Sweet 21 🎉</p>
-					</div>
-				</div>
-			</div>
-
-			<!-- Interactive Mini Game / Love Question -->
-			<div style="margin-top: 40px; background: rgba(255, 192, 203, 0.2); padding: 25px; border-radius: 15px; border: 1px dashed #ff69b4; max-width: 600px; margin-left: auto; margin-right: auto;">
-				<h3 style="color: #fff; font-family: 'Signika', sans-serif; font-size: 20px;">Quick Question for You, Sayang! 💕</h3>
-				<p style="color: #eee; font-size: 16px; margin: 15px 0;">Seberapa sayang kamu ke Arfa hari ini?</p>
-				<button id="love_btn_yes" class="btn btn-danger" style="margin: 5px; padding: 10px 20px; font-weight: bold;">Sayang Banget! 🥰</button>
-				<button id="love_btn_no" class="btn btn-default" style="margin: 5px; padding: 10px 20px; position: relative;">Biasa Aja 😜</button>
-				<p id="love_response" style="color: #fff; font-weight: bold; margin-top: 15px; font-size: 18px;"></p>
-			</div>
-
-			<div style="margin-top: 40px;">
-				<button id="surprise_btn" class="btn btn-success btn-lg" style="padding: 12px 30px; font-size: 18px; border-radius: 30px;">Click For Secret Love Note 💌</button>
-				<div id="secret_note" style="display:none; margin-top: 20px; background: rgba(255, 182, 193, 0.95); padding: 25px; border-radius: 15px; max-width: 600px; margin-left: auto; margin-right: auto; color: #5a2a27; box-shadow: 0 10px 30px rgba(0,0,0,0.3); border: 2px solid #ff69b4;">
-					<h3 style="font-family: 'Signika', sans-serif; color: #d81b60;">To My Dearest Atya Rianina Putri, 💖</h3>
-					<p style="font-size: 16px; line-height: 1.6; font-family: 'Signika', sans-serif;">
-						Happy 21st Birthday, kesayanganku! Di hari spesial tanggal 09 Desember 2026 ini, aku cuma mau bilang terima kasih banyak udah jadi perempuan paling sabar, hebat, dan berarti di hidup aku. Semoga bertambahnya usia kamu ini membawa berkah yang melimpah, makin sukses kuliah/karirnya, dan semua impian kamu satu persatu tercapai. Ingat ya, aku bakal selalu ada di samping kamu dalam keadaan apapun. I love you so, so much! ✨🌸
-					</p>
-				</div>
-			</div>
-		</div>
-
-		<!-- Footer copyright -->
-		<div style="text-align: center; color: #fff; padding: 30px 20px; font-family: 'Signika', sans-serif; font-size: 15px; opacity: 0.9; margin-bottom: 60px;">
-			Made by Arfa with love ❤️
-		</div>
-	</div>
+        // Secret note toggle
+        $('#surprise_btn').click(function() {
+            $('#secret_note').slideToggle('slow');
+        });
+    </script>
 </body>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
-<script src="assets/effect.js"></script>
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-58229732-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
 </html>
